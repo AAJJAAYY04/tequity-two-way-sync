@@ -1,0 +1,957 @@
+{
+  "nextOutboxSeq": 12,
+  "records": {
+    "customer:cust-1": {
+      "id": "cust-1",
+      "entityType": "customer",
+      "sfId": "001F07B23F9BD43429",
+      "fields": {
+        "name": "Acme Corporation",
+        "phone": "+1-555-0222",
+        "city": "New York",
+        "status": "vip"
+      },
+      "version": 6,
+      "fieldMeta": {
+        "name": {
+          "ts": "2026-12-08T14:58:25.913Z",
+          "src": "portal"
+        },
+        "phone": {
+          "ts": "2026-12-08T14:58:25.912Z",
+          "src": "salesforce"
+        },
+        "city": {
+          "ts": "2026-12-08T14:58:20.653Z",
+          "src": "portal"
+        },
+        "status": {
+          "ts": "2026-12-08T14:58:21.003Z",
+          "src": "salesforce"
+        }
+      },
+      "sfModstamp": "2026-12-08T14:58:31.166Z",
+      "lastOutboundNonce": "de7f1aba-ba97-4306-bf9e-bb000037b600",
+      "isDeleted": false,
+      "createdAt": "2026-12-08T14:58:20.605Z",
+      "updatedAt": "2026-12-08T14:58:21.152Z"
+    },
+    "customer:outage-cust-1": {
+      "id": "outage-cust-1",
+      "entityType": "customer",
+      "sfId": "001C8F667914BF9368",
+      "fields": {
+        "name": "Outage Customer 1",
+        "phone": "+1-555-1001"
+      },
+      "version": 1,
+      "fieldMeta": {
+        "name": {
+          "ts": "2026-12-08T14:58:21.170Z",
+          "src": "portal"
+        },
+        "phone": {
+          "ts": "2026-12-08T14:58:21.170Z",
+          "src": "portal"
+        }
+      },
+      "sfModstamp": "2026-12-08T14:58:21.577Z",
+      "lastOutboundNonce": "b3525e0a-2384-4aac-be46-cded930ac9c6",
+      "isDeleted": false,
+      "createdAt": "2026-12-08T14:58:21.170Z",
+      "updatedAt": "2026-12-08T14:58:21.580Z"
+    },
+    "customer:outage-cust-2": {
+      "id": "outage-cust-2",
+      "entityType": "customer",
+      "sfId": "001D9C234C2C614974",
+      "fields": {
+        "name": "Outage Customer 2",
+        "phone": "+1-555-1002"
+      },
+      "version": 1,
+      "fieldMeta": {
+        "name": {
+          "ts": "2026-12-08T14:58:21.172Z",
+          "src": "portal"
+        },
+        "phone": {
+          "ts": "2026-12-08T14:58:21.172Z",
+          "src": "portal"
+        }
+      },
+      "sfModstamp": "2026-12-08T14:58:21.834Z",
+      "lastOutboundNonce": "0453e078-e52c-4c90-a528-670c40b44906",
+      "isDeleted": false,
+      "createdAt": "2026-12-08T14:58:21.172Z",
+      "updatedAt": "2026-12-08T14:58:21.845Z"
+    },
+    "customer:outage-cust-3": {
+      "id": "outage-cust-3",
+      "entityType": "customer",
+      "sfId": "00162FFCBE800A68DA",
+      "fields": {
+        "name": "Outage Customer 3",
+        "phone": "+1-555-1003"
+      },
+      "version": 1,
+      "fieldMeta": {
+        "name": {
+          "ts": "2026-12-08T14:58:21.176Z",
+          "src": "portal"
+        },
+        "phone": {
+          "ts": "2026-12-08T14:58:21.176Z",
+          "src": "portal"
+        }
+      },
+      "sfModstamp": "2026-12-08T14:58:22.100Z",
+      "lastOutboundNonce": "e1f817fa-0b18-48a1-9129-50d5f036d0c4",
+      "isDeleted": false,
+      "createdAt": "2026-12-08T14:58:21.176Z",
+      "updatedAt": "2026-12-08T14:58:22.113Z"
+    },
+    "customer:outage-cust-4": {
+      "id": "outage-cust-4",
+      "entityType": "customer",
+      "sfId": "00119E06D49669AAD8",
+      "fields": {
+        "name": "Outage Customer 4",
+        "phone": "+1-555-1004"
+      },
+      "version": 1,
+      "fieldMeta": {
+        "name": {
+          "ts": "2026-12-08T14:58:21.179Z",
+          "src": "portal"
+        },
+        "phone": {
+          "ts": "2026-12-08T14:58:21.179Z",
+          "src": "portal"
+        }
+      },
+      "sfModstamp": "2026-12-08T14:58:22.351Z",
+      "lastOutboundNonce": "6ff2413a-4a85-49f1-b708-c80d6d70b0f6",
+      "isDeleted": false,
+      "createdAt": "2026-12-08T14:58:21.179Z",
+      "updatedAt": "2026-12-08T14:58:22.362Z"
+    },
+    "customer:outage-cust-5": {
+      "id": "outage-cust-5",
+      "entityType": "customer",
+      "sfId": "0015A9B15D91202BA3",
+      "fields": {
+        "name": "Outage Customer 5",
+        "phone": "+1-555-1005"
+      },
+      "version": 1,
+      "fieldMeta": {
+        "name": {
+          "ts": "2026-12-08T14:58:21.182Z",
+          "src": "portal"
+        },
+        "phone": {
+          "ts": "2026-12-08T14:58:21.182Z",
+          "src": "portal"
+        }
+      },
+      "sfModstamp": "2026-12-08T14:58:22.617Z",
+      "lastOutboundNonce": "e726e819-505e-4365-9a4b-05e014cf9e53",
+      "isDeleted": false,
+      "createdAt": "2026-12-08T14:58:21.182Z",
+      "updatedAt": "2026-12-08T14:58:22.630Z"
+    },
+    "customer:outage-cust-6": {
+      "id": "outage-cust-6",
+      "entityType": "customer",
+      "sfId": "001DA0E2B9493F9EF4",
+      "fields": {
+        "name": "Outage Customer 6",
+        "phone": "+1-555-1006"
+      },
+      "version": 1,
+      "fieldMeta": {
+        "name": {
+          "ts": "2026-12-08T14:58:21.184Z",
+          "src": "portal"
+        },
+        "phone": {
+          "ts": "2026-12-08T14:58:21.184Z",
+          "src": "portal"
+        }
+      },
+      "sfModstamp": "2026-12-08T14:58:22.882Z",
+      "lastOutboundNonce": "c6082f32-fdb8-43f1-99b1-446b1c5b6e59",
+      "isDeleted": false,
+      "createdAt": "2026-12-08T14:58:21.184Z",
+      "updatedAt": "2026-12-08T14:58:22.894Z"
+    },
+    "customer:outage-cust-7": {
+      "id": "outage-cust-7",
+      "entityType": "customer",
+      "sfId": "001D19D858677CE880",
+      "fields": {
+        "name": "Outage Customer 7",
+        "phone": "+1-555-1007"
+      },
+      "version": 1,
+      "fieldMeta": {
+        "name": {
+          "ts": "2026-12-08T14:58:21.186Z",
+          "src": "portal"
+        },
+        "phone": {
+          "ts": "2026-12-08T14:58:21.186Z",
+          "src": "portal"
+        }
+      },
+      "sfModstamp": "2026-12-08T14:58:23.132Z",
+      "lastOutboundNonce": "da741850-c274-4d3b-96ad-3ad5404bc790",
+      "isDeleted": false,
+      "createdAt": "2026-12-08T14:58:21.186Z",
+      "updatedAt": "2026-12-08T14:58:23.144Z"
+    },
+    "customer:outage-cust-8": {
+      "id": "outage-cust-8",
+      "entityType": "customer",
+      "sfId": "0010E05A4B4CF419C3",
+      "fields": {
+        "name": "Outage Customer 8",
+        "phone": "+1-555-1008"
+      },
+      "version": 1,
+      "fieldMeta": {
+        "name": {
+          "ts": "2026-12-08T14:58:21.189Z",
+          "src": "portal"
+        },
+        "phone": {
+          "ts": "2026-12-08T14:58:21.189Z",
+          "src": "portal"
+        }
+      },
+      "sfModstamp": "2026-12-08T14:58:23.383Z",
+      "lastOutboundNonce": "d0879c21-0b01-4166-b0b7-2cea4adf1d65",
+      "isDeleted": false,
+      "createdAt": "2026-12-08T14:58:21.189Z",
+      "updatedAt": "2026-12-08T14:58:23.394Z"
+    }
+  },
+  "processedEventIds": {
+    "sf-evt-0c74d0e7-4b19-4fa6-a0c8-ae65b8e4b3b9": {
+      "eventId": "sf-evt-0c74d0e7-4b19-4fa6-a0c8-ae65b8e4b3b9",
+      "entityType": "customer",
+      "sfId": "001F07B23F9BD43429",
+      "sfModstamp": "2026-12-08T14:58:20.629Z",
+      "receivedAt": "2026-12-08T14:58:20.648Z"
+    },
+    "sf-evt-07378d66-43b1-478e-964b-415382e17ef8": {
+      "eventId": "sf-evt-07378d66-43b1-478e-964b-415382e17ef8",
+      "entityType": "customer",
+      "sfId": "001F07B23F9BD43429",
+      "sfModstamp": "2026-12-08T14:58:20.673Z",
+      "receivedAt": "2026-12-08T14:58:20.677Z"
+    },
+    "sf-evt-bb7dccf7-e914-4afc-baab-a9e7af0d48a9": {
+      "eventId": "sf-evt-bb7dccf7-e914-4afc-baab-a9e7af0d48a9",
+      "entityType": "customer",
+      "sfId": "001F07B23F9BD43429",
+      "sfModstamp": "2026-12-08T14:58:20.879Z",
+      "receivedAt": "2026-12-08T14:58:20.895Z"
+    },
+    "evt-dup-check-001": {
+      "eventId": "evt-dup-check-001",
+      "entityType": "customer",
+      "sfId": "001F07B23F9BD43429",
+      "sfModstamp": "2026-12-08T14:58:20.998Z",
+      "receivedAt": "2026-12-08T14:58:20.900Z"
+    },
+    "sf-evt-57fc7e9f-d21c-4687-a5d2-441a04a6d8a4": {
+      "eventId": "sf-evt-57fc7e9f-d21c-4687-a5d2-441a04a6d8a4",
+      "entityType": "customer",
+      "sfId": "001F07B23F9BD43429",
+      "sfModstamp": "2026-12-08T14:58:25.907Z",
+      "receivedAt": "2026-12-08T14:58:20.927Z"
+    },
+    "evt-out-of-order-001": {
+      "eventId": "evt-out-of-order-001",
+      "entityType": "customer",
+      "sfId": "001F07B23F9BD43429",
+      "sfModstamp": "2026-12-08T14:57:20.931Z",
+      "receivedAt": "2026-12-08T14:58:20.932Z"
+    },
+    "sf-evt-5276de2c-1acd-4496-9c90-94a34e161286": {
+      "eventId": "sf-evt-5276de2c-1acd-4496-9c90-94a34e161286",
+      "entityType": "customer",
+      "sfId": "001F07B23F9BD43429",
+      "sfModstamp": "2026-12-08T14:58:21.145Z",
+      "receivedAt": "2026-12-08T14:58:21.161Z"
+    },
+    "evt-shared-actor-echo-001": {
+      "eventId": "evt-shared-actor-echo-001",
+      "entityType": "customer",
+      "sfId": "001F07B23F9BD43429",
+      "sfModstamp": "2026-12-08T14:58:31.166Z",
+      "receivedAt": "2026-12-08T14:58:21.167Z"
+    },
+    "sf-evt-8da0cf98-5391-4c15-acba-7065d3bc2ca9": {
+      "eventId": "sf-evt-8da0cf98-5391-4c15-acba-7065d3bc2ca9",
+      "entityType": "customer",
+      "sfId": "001C8F667914BF9368",
+      "sfModstamp": "2026-12-08T14:58:21.577Z",
+      "receivedAt": "2026-12-08T14:58:21.598Z"
+    },
+    "sf-evt-531c9c59-9e32-42c9-aa3b-f4d07228a322": {
+      "eventId": "sf-evt-531c9c59-9e32-42c9-aa3b-f4d07228a322",
+      "entityType": "customer",
+      "sfId": "001D9C234C2C614974",
+      "sfModstamp": "2026-12-08T14:58:21.834Z",
+      "receivedAt": "2026-12-08T14:58:21.854Z"
+    },
+    "sf-evt-39ef645a-0f2c-43d5-b4e8-93235a83f15b": {
+      "eventId": "sf-evt-39ef645a-0f2c-43d5-b4e8-93235a83f15b",
+      "entityType": "customer",
+      "sfId": "00162FFCBE800A68DA",
+      "sfModstamp": "2026-12-08T14:58:22.100Z",
+      "receivedAt": "2026-12-08T14:58:22.121Z"
+    },
+    "sf-evt-9a972099-d8aa-4aa0-a218-aea1bc8d1b56": {
+      "eventId": "sf-evt-9a972099-d8aa-4aa0-a218-aea1bc8d1b56",
+      "entityType": "customer",
+      "sfId": "00119E06D49669AAD8",
+      "sfModstamp": "2026-12-08T14:58:22.351Z",
+      "receivedAt": "2026-12-08T14:58:22.370Z"
+    },
+    "sf-evt-72f088dc-4b99-4fd9-b00f-97dd242133e8": {
+      "eventId": "sf-evt-72f088dc-4b99-4fd9-b00f-97dd242133e8",
+      "entityType": "customer",
+      "sfId": "0015A9B15D91202BA3",
+      "sfModstamp": "2026-12-08T14:58:22.617Z",
+      "receivedAt": "2026-12-08T14:58:22.640Z"
+    },
+    "sf-evt-768d0adb-f88e-4a16-a1ca-f9a2fc0aa9eb": {
+      "eventId": "sf-evt-768d0adb-f88e-4a16-a1ca-f9a2fc0aa9eb",
+      "entityType": "customer",
+      "sfId": "001DA0E2B9493F9EF4",
+      "sfModstamp": "2026-12-08T14:58:22.882Z",
+      "receivedAt": "2026-12-08T14:58:22.905Z"
+    },
+    "sf-evt-1ad058f2-b1aa-4323-93b0-f491c6658f9c": {
+      "eventId": "sf-evt-1ad058f2-b1aa-4323-93b0-f491c6658f9c",
+      "entityType": "customer",
+      "sfId": "001D19D858677CE880",
+      "sfModstamp": "2026-12-08T14:58:23.132Z",
+      "receivedAt": "2026-12-08T14:58:23.155Z"
+    },
+    "sf-evt-f4792662-62c4-480d-9fd9-c0964fc5f1cd": {
+      "eventId": "sf-evt-f4792662-62c4-480d-9fd9-c0964fc5f1cd",
+      "entityType": "customer",
+      "sfId": "0010E05A4B4CF419C3",
+      "sfModstamp": "2026-12-08T14:58:23.383Z",
+      "receivedAt": "2026-12-08T14:58:23.405Z"
+    }
+  },
+  "outbox": [
+    {
+      "id": "4e4c182a-c9f8-4fd0-abaa-978c4ffaf9d5",
+      "seq": 1,
+      "entityType": "customer",
+      "entityId": "cust-1",
+      "sfId": "001F07B23F9BD43429",
+      "op": "insert",
+      "changedFields": {
+        "name": "Acme Corp",
+        "phone": "+1-555-0100",
+        "city": "Austin",
+        "status": "active"
+      },
+      "fieldTimestamps": {
+        "name": "2026-12-08T14:58:20.605Z",
+        "phone": "2026-12-08T14:58:20.605Z",
+        "city": "2026-12-08T14:58:20.605Z",
+        "status": "2026-12-08T14:58:20.605Z"
+      },
+      "syncNonce": "cc1d1afd-0123-4e2a-971d-26092d6c6d12",
+      "status": "done",
+      "attempts": 0,
+      "nextAttemptAt": "2026-12-08T14:58:20.605Z",
+      "lockedAt": null,
+      "lastError": null,
+      "createdAt": "2026-12-08T14:58:20.605Z",
+      "updatedAt": "2026-12-08T14:58:20.640Z"
+    },
+    {
+      "id": "a52eb390-5cdc-4174-a1dc-8344c9b4b18b",
+      "seq": 2,
+      "entityType": "customer",
+      "entityId": "cust-1",
+      "sfId": "001F07B23F9BD43429",
+      "op": "update",
+      "changedFields": {
+        "city": "New York"
+      },
+      "fieldTimestamps": {
+        "city": "2026-12-08T14:58:20.653Z"
+      },
+      "syncNonce": "6cfeac03-d0c2-4f30-9d0e-76c7ebbb19e6",
+      "status": "done",
+      "attempts": 0,
+      "nextAttemptAt": "2026-12-08T14:58:20.653Z",
+      "lockedAt": null,
+      "lastError": null,
+      "createdAt": "2026-12-08T14:58:20.653Z",
+      "updatedAt": "2026-12-08T14:58:20.886Z"
+    },
+    {
+      "id": "0646dbbe-10ae-427c-9543-de14f9d8f516",
+      "seq": 3,
+      "entityType": "customer",
+      "entityId": "cust-1",
+      "sfId": "001F07B23F9BD43429",
+      "op": "update",
+      "changedFields": {
+        "name": "Acme Corporation"
+      },
+      "fieldTimestamps": {
+        "name": "2026-12-08T14:58:25.913Z"
+      },
+      "syncNonce": "de7f1aba-ba97-4306-bf9e-bb000037b600",
+      "status": "done",
+      "attempts": 0,
+      "nextAttemptAt": "2026-12-08T14:58:20.937Z",
+      "lockedAt": null,
+      "lastError": null,
+      "createdAt": "2026-12-08T14:58:20.937Z",
+      "updatedAt": "2026-12-08T14:58:21.152Z"
+    },
+    {
+      "id": "f0349914-3267-47a3-b7b7-e80705bc7c89",
+      "seq": 4,
+      "entityType": "customer",
+      "entityId": "outage-cust-1",
+      "sfId": "001C8F667914BF9368",
+      "op": "insert",
+      "changedFields": {
+        "name": "Outage Customer 1",
+        "phone": "+1-555-1001"
+      },
+      "fieldTimestamps": {
+        "name": "2026-12-08T14:58:21.170Z",
+        "phone": "2026-12-08T14:58:21.170Z"
+      },
+      "syncNonce": "b3525e0a-2384-4aac-be46-cded930ac9c6",
+      "status": "done",
+      "attempts": 1,
+      "nextAttemptAt": "2026-12-08T14:58:21.519Z",
+      "lockedAt": null,
+      "lastError": null,
+      "createdAt": "2026-12-08T14:58:21.170Z",
+      "updatedAt": "2026-12-08T14:58:21.580Z"
+    },
+    {
+      "id": "a409a517-d74a-43cb-98fd-d02a7723bf53",
+      "seq": 5,
+      "entityType": "customer",
+      "entityId": "outage-cust-2",
+      "sfId": "001D9C234C2C614974",
+      "op": "insert",
+      "changedFields": {
+        "name": "Outage Customer 2",
+        "phone": "+1-555-1002"
+      },
+      "fieldTimestamps": {
+        "name": "2026-12-08T14:58:21.172Z",
+        "phone": "2026-12-08T14:58:21.172Z"
+      },
+      "syncNonce": "0453e078-e52c-4c90-a528-670c40b44906",
+      "status": "done",
+      "attempts": 0,
+      "nextAttemptAt": "2026-12-08T14:58:21.567Z",
+      "lockedAt": null,
+      "lastError": null,
+      "createdAt": "2026-12-08T14:58:21.172Z",
+      "updatedAt": "2026-12-08T14:58:21.845Z"
+    },
+    {
+      "id": "0b4d1d4f-9910-4190-b1bc-17ed99b2cca1",
+      "seq": 6,
+      "entityType": "customer",
+      "entityId": "outage-cust-3",
+      "sfId": "00162FFCBE800A68DA",
+      "op": "insert",
+      "changedFields": {
+        "name": "Outage Customer 3",
+        "phone": "+1-555-1003"
+      },
+      "fieldTimestamps": {
+        "name": "2026-12-08T14:58:21.176Z",
+        "phone": "2026-12-08T14:58:21.176Z"
+      },
+      "syncNonce": "e1f817fa-0b18-48a1-9129-50d5f036d0c4",
+      "status": "done",
+      "attempts": 0,
+      "nextAttemptAt": "2026-12-08T14:58:21.176Z",
+      "lockedAt": null,
+      "lastError": null,
+      "createdAt": "2026-12-08T14:58:21.176Z",
+      "updatedAt": "2026-12-08T14:58:22.113Z"
+    },
+    {
+      "id": "fd6c1ff4-c412-46f0-a55f-b6971939cd8c",
+      "seq": 7,
+      "entityType": "customer",
+      "entityId": "outage-cust-4",
+      "sfId": "00119E06D49669AAD8",
+      "op": "insert",
+      "changedFields": {
+        "name": "Outage Customer 4",
+        "phone": "+1-555-1004"
+      },
+      "fieldTimestamps": {
+        "name": "2026-12-08T14:58:21.179Z",
+        "phone": "2026-12-08T14:58:21.179Z"
+      },
+      "syncNonce": "6ff2413a-4a85-49f1-b708-c80d6d70b0f6",
+      "status": "done",
+      "attempts": 0,
+      "nextAttemptAt": "2026-12-08T14:58:21.179Z",
+      "lockedAt": null,
+      "lastError": null,
+      "createdAt": "2026-12-08T14:58:21.179Z",
+      "updatedAt": "2026-12-08T14:58:22.362Z"
+    },
+    {
+      "id": "ab43f7ff-aef7-4fbc-9823-1fc07a0afda9",
+      "seq": 8,
+      "entityType": "customer",
+      "entityId": "outage-cust-5",
+      "sfId": "0015A9B15D91202BA3",
+      "op": "insert",
+      "changedFields": {
+        "name": "Outage Customer 5",
+        "phone": "+1-555-1005"
+      },
+      "fieldTimestamps": {
+        "name": "2026-12-08T14:58:21.182Z",
+        "phone": "2026-12-08T14:58:21.182Z"
+      },
+      "syncNonce": "e726e819-505e-4365-9a4b-05e014cf9e53",
+      "status": "done",
+      "attempts": 0,
+      "nextAttemptAt": "2026-12-08T14:58:21.182Z",
+      "lockedAt": null,
+      "lastError": null,
+      "createdAt": "2026-12-08T14:58:21.182Z",
+      "updatedAt": "2026-12-08T14:58:22.630Z"
+    },
+    {
+      "id": "1293162f-bc73-4e11-9a36-0307a33bb8cf",
+      "seq": 9,
+      "entityType": "customer",
+      "entityId": "outage-cust-6",
+      "sfId": "001DA0E2B9493F9EF4",
+      "op": "insert",
+      "changedFields": {
+        "name": "Outage Customer 6",
+        "phone": "+1-555-1006"
+      },
+      "fieldTimestamps": {
+        "name": "2026-12-08T14:58:21.184Z",
+        "phone": "2026-12-08T14:58:21.184Z"
+      },
+      "syncNonce": "c6082f32-fdb8-43f1-99b1-446b1c5b6e59",
+      "status": "done",
+      "attempts": 0,
+      "nextAttemptAt": "2026-12-08T14:58:21.184Z",
+      "lockedAt": null,
+      "lastError": null,
+      "createdAt": "2026-12-08T14:58:21.184Z",
+      "updatedAt": "2026-12-08T14:58:22.894Z"
+    },
+    {
+      "id": "45c8f32d-da88-46e1-ac57-bcb0e6beb7f3",
+      "seq": 10,
+      "entityType": "customer",
+      "entityId": "outage-cust-7",
+      "sfId": "001D19D858677CE880",
+      "op": "insert",
+      "changedFields": {
+        "name": "Outage Customer 7",
+        "phone": "+1-555-1007"
+      },
+      "fieldTimestamps": {
+        "name": "2026-12-08T14:58:21.186Z",
+        "phone": "2026-12-08T14:58:21.186Z"
+      },
+      "syncNonce": "da741850-c274-4d3b-96ad-3ad5404bc790",
+      "status": "done",
+      "attempts": 0,
+      "nextAttemptAt": "2026-12-08T14:58:21.186Z",
+      "lockedAt": null,
+      "lastError": null,
+      "createdAt": "2026-12-08T14:58:21.186Z",
+      "updatedAt": "2026-12-08T14:58:23.144Z"
+    },
+    {
+      "id": "af5d2f95-3b9f-402d-bdcf-3808c07c0fdd",
+      "seq": 11,
+      "entityType": "customer",
+      "entityId": "outage-cust-8",
+      "sfId": "0010E05A4B4CF419C3",
+      "op": "insert",
+      "changedFields": {
+        "name": "Outage Customer 8",
+        "phone": "+1-555-1008"
+      },
+      "fieldTimestamps": {
+        "name": "2026-12-08T14:58:21.189Z",
+        "phone": "2026-12-08T14:58:21.189Z"
+      },
+      "syncNonce": "d0879c21-0b01-4166-b0b7-2cea4adf1d65",
+      "status": "done",
+      "attempts": 0,
+      "nextAttemptAt": "2026-12-08T14:58:21.189Z",
+      "lockedAt": null,
+      "lastError": null,
+      "createdAt": "2026-12-08T14:58:21.189Z",
+      "updatedAt": "2026-12-08T14:58:23.394Z"
+    }
+  ],
+  "auditLogs": [
+    {
+      "id": "c4a3f0ee-8a43-43ef-9a82-aea9c9517715",
+      "entityType": "customer",
+      "entityId": "cust-1",
+      "sfId": null,
+      "source": "portal",
+      "actorId": "ops-seed",
+      "correlationId": "portal-4a85d52d-1196-4980-a11e-0f70c77f564f",
+      "occurredAt": "2026-12-08T14:58:20.605Z",
+      "recordedAt": "2026-12-08T14:58:20.605Z",
+      "changedFields": {
+        "name": {
+          "newValue": "Acme Corp",
+          "applied": true,
+          "reason": "applied"
+        },
+        "phone": {
+          "newValue": "+1-555-0100",
+          "applied": true,
+          "reason": "applied"
+        },
+        "city": {
+          "newValue": "Austin",
+          "applied": true,
+          "reason": "applied"
+        },
+        "status": {
+          "newValue": "active",
+          "applied": true,
+          "reason": "applied"
+        }
+      }
+    },
+    {
+      "id": "4086e523-8af6-42b7-8a99-67f1363e1866",
+      "entityType": "customer",
+      "entityId": "cust-1",
+      "sfId": "001F07B23F9BD43429",
+      "source": "portal",
+      "actorId": "finance-user-1",
+      "correlationId": "portal-ce781bcb-ec9c-433f-82a9-1cf95f610c2d",
+      "occurredAt": "2026-12-08T14:58:20.653Z",
+      "recordedAt": "2026-12-08T14:58:20.653Z",
+      "changedFields": {
+        "city": {
+          "oldValue": "Austin",
+          "newValue": "New York",
+          "applied": true,
+          "reason": "applied"
+        }
+      }
+    },
+    {
+      "id": "1577e37f-921e-4737-bbfc-8321c81d4987",
+      "entityType": "customer",
+      "entityId": "cust-1",
+      "sfId": "001F07B23F9BD43429",
+      "source": "salesforce",
+      "actorId": "sales-rep-1",
+      "correlationId": "sf-evt-07378d66-43b1-478e-964b-415382e17ef8",
+      "occurredAt": "2026-12-08T14:58:20.673Z",
+      "recordedAt": "2026-12-08T14:58:20.677Z",
+      "changedFields": {
+        "phone": {
+          "oldValue": "+1-555-0100",
+          "newValue": "+1-555-0199",
+          "applied": true,
+          "reason": "conflict_sf_won",
+          "conflictWithinSkewWindow": true
+        }
+      }
+    },
+    {
+      "id": "50042479-0195-4b8b-9ea2-e42a74115654",
+      "entityType": "customer",
+      "entityId": "cust-1",
+      "sfId": "001F07B23F9BD43429",
+      "source": "salesforce",
+      "actorId": "sales-rep-2",
+      "correlationId": "evt-dup-check-001",
+      "occurredAt": "2026-12-08T14:58:20.998Z",
+      "recordedAt": "2026-12-08T14:58:20.900Z",
+      "changedFields": {
+        "status": {
+          "oldValue": "active",
+          "newValue": "vip",
+          "applied": true,
+          "reason": "conflict_sf_won",
+          "conflictWithinSkewWindow": true
+        }
+      }
+    },
+    {
+      "id": "d9bf0e3a-fbe5-49b9-af71-d9a31158528f",
+      "entityType": "customer",
+      "entityId": "cust-1",
+      "sfId": "001F07B23F9BD43429",
+      "source": "salesforce",
+      "actorId": "sales-rep-3",
+      "correlationId": "sf-evt-57fc7e9f-d21c-4687-a5d2-441a04a6d8a4",
+      "occurredAt": "2026-12-08T14:58:25.907Z",
+      "recordedAt": "2026-12-08T14:58:20.927Z",
+      "changedFields": {
+        "phone": {
+          "oldValue": "+1-555-0199",
+          "newValue": "+1-555-0222",
+          "applied": true,
+          "reason": "applied"
+        }
+      }
+    },
+    {
+      "id": "d505907e-f610-432f-b923-76a723a141eb",
+      "entityType": "customer",
+      "entityId": "cust-1",
+      "sfId": "001F07B23F9BD43429",
+      "source": "salesforce",
+      "actorId": "sales-rep-legacy",
+      "correlationId": "evt-out-of-order-001",
+      "occurredAt": "2026-12-08T14:57:20.931Z",
+      "recordedAt": "2026-12-08T14:58:20.932Z",
+      "changedFields": {
+        "phone": {
+          "oldValue": "+1-555-0222",
+          "newValue": "+1-555-0001",
+          "applied": false,
+          "reason": "stale_out_of_order"
+        }
+      }
+    },
+    {
+      "id": "d8f29775-990b-4b0f-83ba-5a4c3761eaf0",
+      "entityType": "customer",
+      "entityId": "cust-1",
+      "sfId": "001F07B23F9BD43429",
+      "source": "portal",
+      "actorId": "ops-user-2",
+      "correlationId": "portal-e5487acc-8664-4aa1-9c43-fb545c5c0c1c",
+      "occurredAt": "2026-12-08T14:58:20.937Z",
+      "recordedAt": "2026-12-08T14:58:20.937Z",
+      "changedFields": {
+        "name": {
+          "oldValue": "Acme Corp",
+          "newValue": "Acme Corporation",
+          "applied": true,
+          "reason": "applied"
+        }
+      }
+    },
+    {
+      "id": "1ac5ef62-55dd-432f-9787-95004e91957e",
+      "entityType": "customer",
+      "entityId": "outage-cust-1",
+      "sfId": null,
+      "source": "portal",
+      "actorId": "ops-outage-user",
+      "correlationId": "portal-6d5f009d-19bd-4978-9a0a-e23d0dbb34bd",
+      "occurredAt": "2026-12-08T14:58:21.170Z",
+      "recordedAt": "2026-12-08T14:58:21.170Z",
+      "changedFields": {
+        "name": {
+          "newValue": "Outage Customer 1",
+          "applied": true,
+          "reason": "applied"
+        },
+        "phone": {
+          "newValue": "+1-555-1001",
+          "applied": true,
+          "reason": "applied"
+        }
+      }
+    },
+    {
+      "id": "291727f1-7ffb-40d4-9a3f-63e927e44467",
+      "entityType": "customer",
+      "entityId": "outage-cust-2",
+      "sfId": null,
+      "source": "portal",
+      "actorId": "ops-outage-user",
+      "correlationId": "portal-f29e5046-c253-41dc-9ea7-c4b534d17a44",
+      "occurredAt": "2026-12-08T14:58:21.172Z",
+      "recordedAt": "2026-12-08T14:58:21.172Z",
+      "changedFields": {
+        "name": {
+          "newValue": "Outage Customer 2",
+          "applied": true,
+          "reason": "applied"
+        },
+        "phone": {
+          "newValue": "+1-555-1002",
+          "applied": true,
+          "reason": "applied"
+        }
+      }
+    },
+    {
+      "id": "01f48367-0b7c-421c-8ef1-04645639c357",
+      "entityType": "customer",
+      "entityId": "outage-cust-3",
+      "sfId": null,
+      "source": "portal",
+      "actorId": "ops-outage-user",
+      "correlationId": "portal-805e7b6b-1c89-4736-8e9f-04541f7b0b16",
+      "occurredAt": "2026-12-08T14:58:21.176Z",
+      "recordedAt": "2026-12-08T14:58:21.176Z",
+      "changedFields": {
+        "name": {
+          "newValue": "Outage Customer 3",
+          "applied": true,
+          "reason": "applied"
+        },
+        "phone": {
+          "newValue": "+1-555-1003",
+          "applied": true,
+          "reason": "applied"
+        }
+      }
+    },
+    {
+      "id": "b746944b-0c34-4402-88ad-4f3ff955e419",
+      "entityType": "customer",
+      "entityId": "outage-cust-4",
+      "sfId": null,
+      "source": "portal",
+      "actorId": "ops-outage-user",
+      "correlationId": "portal-320645b3-7212-45be-b99e-aed123804d02",
+      "occurredAt": "2026-12-08T14:58:21.179Z",
+      "recordedAt": "2026-12-08T14:58:21.179Z",
+      "changedFields": {
+        "name": {
+          "newValue": "Outage Customer 4",
+          "applied": true,
+          "reason": "applied"
+        },
+        "phone": {
+          "newValue": "+1-555-1004",
+          "applied": true,
+          "reason": "applied"
+        }
+      }
+    },
+    {
+      "id": "a2277293-57a3-4c1c-a949-2d5d3d5d7dd5",
+      "entityType": "customer",
+      "entityId": "outage-cust-5",
+      "sfId": null,
+      "source": "portal",
+      "actorId": "ops-outage-user",
+      "correlationId": "portal-e3941e17-f0c3-4966-a4e9-68d29ad0d738",
+      "occurredAt": "2026-12-08T14:58:21.182Z",
+      "recordedAt": "2026-12-08T14:58:21.182Z",
+      "changedFields": {
+        "name": {
+          "newValue": "Outage Customer 5",
+          "applied": true,
+          "reason": "applied"
+        },
+        "phone": {
+          "newValue": "+1-555-1005",
+          "applied": true,
+          "reason": "applied"
+        }
+      }
+    },
+    {
+      "id": "5e102161-4011-42f7-9f43-22a4de259240",
+      "entityType": "customer",
+      "entityId": "outage-cust-6",
+      "sfId": null,
+      "source": "portal",
+      "actorId": "ops-outage-user",
+      "correlationId": "portal-e49c2590-b37a-4696-abd5-0d4773e8c55a",
+      "occurredAt": "2026-12-08T14:58:21.184Z",
+      "recordedAt": "2026-12-08T14:58:21.184Z",
+      "changedFields": {
+        "name": {
+          "newValue": "Outage Customer 6",
+          "applied": true,
+          "reason": "applied"
+        },
+        "phone": {
+          "newValue": "+1-555-1006",
+          "applied": true,
+          "reason": "applied"
+        }
+      }
+    },
+    {
+      "id": "3700e255-c4db-44e8-882c-49143d5080e7",
+      "entityType": "customer",
+      "entityId": "outage-cust-7",
+      "sfId": null,
+      "source": "portal",
+      "actorId": "ops-outage-user",
+      "correlationId": "portal-d4d282a4-a28c-4de7-af21-4b21dcfe9378",
+      "occurredAt": "2026-12-08T14:58:21.186Z",
+      "recordedAt": "2026-12-08T14:58:21.186Z",
+      "changedFields": {
+        "name": {
+          "newValue": "Outage Customer 7",
+          "applied": true,
+          "reason": "applied"
+        },
+        "phone": {
+          "newValue": "+1-555-1007",
+          "applied": true,
+          "reason": "applied"
+        }
+      }
+    },
+    {
+      "id": "76d9b123-81bd-42c5-bde7-1a2f37ab20ee",
+      "entityType": "customer",
+      "entityId": "outage-cust-8",
+      "sfId": null,
+      "source": "portal",
+      "actorId": "ops-outage-user",
+      "correlationId": "portal-8f30c36e-8de2-4de1-8c98-9d288aa0279e",
+      "occurredAt": "2026-12-08T14:58:21.189Z",
+      "recordedAt": "2026-12-08T14:58:21.189Z",
+      "changedFields": {
+        "name": {
+          "newValue": "Outage Customer 8",
+          "applied": true,
+          "reason": "applied"
+        },
+        "phone": {
+          "newValue": "+1-555-1008",
+          "applied": true,
+          "reason": "applied"
+        }
+      }
+    }
+  ],
+  "watermarks": {},
+  "sfClockOffsetMs": 1
+}
